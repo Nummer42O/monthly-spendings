@@ -1,0 +1,30 @@
+{
+  "standard": {
+    "standardCategories": {
+      "Einnahme": "#00ff00",
+      "": "<background>",
+      "Essen": "#8d4d2f",
+      "Freizeit": "#2afbf8",
+      "Haushalt": "#95df71",
+      "Kleidung": "#0b337f",
+      "Kreativ": "#ff71c9",
+      "Merch": "#553177",
+      "WTB": "#efd04c"
+    },
+    "lastFilepath": "files/file-03-2021.csv",
+    "standardCurrency": "EUR",
+    "standardBudget": "0"
+  },
+  "settings": {
+    "autoSave": true,
+    "openCurrent": true,
+    "darkTheme": false,
+    "timestampDate": true,
+    "timestampTime": true,
+    "adoptBudget": true
+  },
+  "window": {
+    "state": "zoomed",
+    "size": "1294x778+411+136"
+  }
+}
